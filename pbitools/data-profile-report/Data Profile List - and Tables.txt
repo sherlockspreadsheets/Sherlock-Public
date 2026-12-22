@@ -1,0 +1,111 @@
+
+-------------------------------------
+Data Profile - eTicket (small tables)
+-------------------------------------
+eticket.org (3 rows)
+eticket.thirdpartyapprover (4)
+eticket.activedriver (13 rows) 
+eticket.yard (31)
+eticket.pipelinecontract (25)
+
+
+-------------------------------------
+Data Profile - Pipeline Meters (Isometry)
+-------------------------------------
+isometry.orbit
+isometry.orbit_friendly
+isometry.fusion_customer_friendly
+isometry.fusion_customer
+reporting.meters_isometry
+
+-------------------------------------
+Data Profile - ARC GIS
+-------------------------------------
+arcgis.wells_master
+arcgis.pipelines_master_1
+arcgis.bison_disposals_base
+arcgis.meters_base1
+arcgis.meter_inspections
+
+
+-------------------------------------
+Data Profile - Global Asset DB (0: All Tables)
+-------------------------------------
+eticket.globaldisposal
+eticket.globalwell
+eticket.globalcompany
+eticket.globaldispute
+quality.global_asset_match_overall
+
+
+-------------------------------------
+Data Profile - Global Asset DB (1: Disposal)
+-------------------------------------
+eticket.globaldisposal
+eticket.disposal
+arcgis.bison_disposals_base
+eticket.disposalcontract
+reporting.bison_disposal_customer_volume
+
+
+-------------------------------------
+Data Profile - Global Asset DB (2: Well)
+-------------------------------------
+eticket.globalwell
+eticket.well
+arcgis.wells_master
+eticket.well_group
+eticket.well_yard
+
+
+-------------------------------------
+Data Profile - Total Revenue By Entity
+-------------------------------------
+eticket.fieldticket
+cj_integration.dss_tickets
+cj_integration.hs_tickets
+eticket.summaryticketpipeline
+
+
+-------------------------------------
+Data Profile - Exec KPI (Revenue)
+-------------------------------------
+reporting.bison_disposal_customer_volume  |==> New view created for Report: `EXEC DASHBOARD` 
+reporting.bison_disposal_combined_volume  |==> Report Usage: `DISPOSAL DAILY VOLUMES`, `PROFIT AND LOSS`
+businessrules.pipeline_meter_volumes  |==> Historical volumes combining ZD and PLOW pipeline meters
+chickfila.disposalticket  |==> Disposal Ticket
+businessrules.modeled_pl  |==> Report Usage: `PROFIT AND LOSS`, models two variable costs associated with disposal volume for real-time view of known expenses (Landowner Expense, Disposal Electricity) 
+
+...
+businessrules.disposal_customer_scenarios |==> Hauler/Operator contracts
+...
+
+-------------------------------------
+Data Profile - Isometry
+-------------------------------------
+...
+...
+...
+...
+...
+
+
+-------------------------------------
+Data Profile - eTicket Contracts
+-------------------------------------
+...
+...
+...
+...
+...
+
+
+
+-------------------------------------
+Data Profile - D365BC (Working Capital - DPO)
+-------------------------------------
+PostedPurchCrMemoHdr
+PostedPurchasCrLine
+PostedPurchInvHdr
+PostedPurchasInvLine
+
